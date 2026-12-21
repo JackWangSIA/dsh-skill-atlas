@@ -1,0 +1,5 @@
+# Skill Atlas: a Host service for reading/writing skills, and a Web client
+# that registers the Skill Atlas sidebar entry and full-width main panel.
+- insert:
+    - id: skill-atlas
+      name: dsh-skill-atlas

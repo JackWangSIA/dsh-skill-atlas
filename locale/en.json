@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Skill Atlas",
+    "description": "Open Skill Atlas from the sidebar to manage Skills discovered by DSH and Codex, or paste a GitHub repository, folder or SKILL.md link to inspect and install it into the shared directory or another managed location. A purpose map turns the description, trigger guidance and sections into clickable nodes; edit one node and write it precisely back to SKILL.md. The AI co-author reads the current Skill and the node you are shaping, and proposes edits you can preview and apply. Each Skill also shows DSH / Codex availability, GitHub sync state and version. Permanent deletion lists every writable copy and asks you to type the Skill name first. Built-in read-only Skills are never modified or deleted. The AI uses DSH's current default model with no separate key, and chat stays in this browser."
+  }
+}

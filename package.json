@@ -1,0 +1,59 @@
+{
+  "name": "dsh-skill-atlas",
+  "version": "0.2.2",
+  "private": true,
+  "type": "module",
+  "description": "Visual Skill management for DeepSeek Harness: GitHub link installation, a purpose mind map, node-level editing, an AI co-author, compatibility and GitHub sync status, versions, and safe permanent deletion.",
+  "author": "JackWangSIA (https://github.com/JackWangSIA)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/JackWangSIA/dsh-skill-atlas.git"
+  },
+  "homepage": "https://github.com/JackWangSIA/dsh-skill-atlas#readme",
+  "bugs": {
+    "url": "https://github.com/JackWangSIA/dsh-skill-atlas/issues"
+  },
+  "icon": "./icon.svg",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "locale",
+    "scripts",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22",
+    "dsh": "^0.3.0-rc.4"
+  },
+  "dependencies": {
+    "yaml": "^2.8.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.10"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test test/*.test.mjs",
+    "check": "node scripts/check.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}
