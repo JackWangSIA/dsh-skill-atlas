@@ -2,7 +2,7 @@
 
 一款面向 DeepSeek Harness（DSH）的 Skill 可视化管理插件。它把散落在 DSH 与 Codex 目录里的 Skills 汇成一张可读、可改、可协作的工作台：**左边选 Skill，中间看用途图谱并局部编写，右边和 AI 一起把 Skill 写清楚**；也可以直接粘贴 GitHub 链接安装 Skill。
 
-> 兼容目标：DSH `^0.3.0-rc.4`。界面语言：简体中文、English（跟随 DSH 语言设置）。
+> 兼容目标：DSH `^0.4.0-rc.1`（已验证 0.4.0-rc.1）。界面语言：简体中文、English（跟随 DSH 语言设置）。
 
 ## 它解决什么
 
